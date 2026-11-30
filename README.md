@@ -24,7 +24,7 @@ This public repository is the official H1DR4 documentation and agent toolkit. Th
 Open any of these examples without an account. Each links the claim to the records a reader can inspect.
 
 - [Cedar Run court records](https://h1dr4.dev/cases/read?type=dossier&id=fe7f5dde-694e-4271-a45e-4bacc1019b62&tip=808). Open the attached Senate print at entry 58, then follow the diagram from the valuation to the appropriation. The reported payment still lacks a located payment record.
-- **Expo ’98 archive comparison.** Compare a roster screenshot, two HTML captures and a separately archived image. Start with the [English worksheet](examples/expo98-worksheet-en.md), [ficha em português](examples/expo98-worksheet-pt.md), or [ficha en español](examples/expo98-worksheet-es.md). The [English answer guide](examples/expo98-arquivo-en.md), [guia de resolução em português](examples/expo98-arquivo-pt.md) [guía de resolución en español](examples/expo98-arquivo-es.md) and [H1DR4 dossier](https://h1dr4.dev/cases/read?type=dossier&id=eda3ada0-effb-4816-8e26-3d3b7aab8f19&tip=818) reveal the challenge answer.
+- **Expo ’98 archive comparison.** Compare a roster screenshot, two HTML captures and a separately archived image. Start with the [English worksheet](examples/expo98-worksheet-en.md), [ficha em português](examples/expo98-worksheet-pt.md), or [ficha en español](examples/expo98-worksheet-es.md). The [English answer guide](examples/expo98-arquivo-en.md), [guia de resolução em português](examples/expo98-arquivo-pt.md), [guía de resolución en español](examples/expo98-arquivo-es.md) and [H1DR4 dossier](https://h1dr4.dev/cases/read?type=dossier&id=eda3ada0-effb-4816-8e26-3d3b7aab8f19&tip=818) reveal the challenge answer.
 - [Public incident map](https://h1dr4.dev/map). Browse reported incidents, then use the [Police.uk source-checking exercise](https://gist.github.com/nativ3ai/5c3400384f77ba936e7332c45eba20e3#file-00-field-exercise-md) to see why several records can share one approximate published point.
 
 ## What H1DR4 Does
@@ -142,6 +142,12 @@ const h1dr4 = createH1dr4McpClient()
 await h1dr4.initialize()
 const skill = await h1dr4.getAgentSkill()
 const cases = await h1dr4.listCases({ limit: 10 })
+```
+
+To reproduce the Expo ’98 attachment check, run this from a checkout with Node.js 18 or later. It reads the public dossier, checks two image hashes and compares the flag GIF with the original archived file. The check verifies file integrity and byte identity.
+
+```bash
+node examples/expo98-check-attachments.mjs
 ```
 
 ## Repository Map

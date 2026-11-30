@@ -19,6 +19,14 @@ This public repository is the official H1DR4 documentation and agent toolkit. Th
 - Changelog: https://h1dr4.dev/changelog
 - X agent: https://x.com/H1DR4_agent
 
+## Try a public investigation
+
+Open any of these examples without an account. Each links the claim to the records a reader can inspect.
+
+- [Cedar Run court records](https://h1dr4.dev/cases/read?type=dossier&id=fe7f5dde-694e-4271-a45e-4bacc1019b62&tip=808). Open the attached Senate print at entry 58, then follow the diagram from the valuation to the appropriation. The reported payment still lacks a located payment record.
+- [Expo ’98 archive comparison](https://h1dr4.dev/cases/read?type=dossier&id=eda3ada0-effb-4816-8e26-3d3b7aab8f19&tip=795). Compare the name in the roster screenshot with its HTML link target and the archive’s capture dates. The worked steps show how to repeat the check. Both walkthroughs reveal their Bellingcat challenge answers.
+- [Public incident map](https://h1dr4.dev/map). Browse reported incidents, then use the [Police.uk source-checking exercise](https://gist.github.com/nativ3ai/5c3400384f77ba936e7332c45eba20e3#file-00-field-exercise-md) to see why several records can share one approximate published point.
+
 ## What H1DR4 Does
 
 H1DR4 coordinates public investigation work across six connected surfaces:

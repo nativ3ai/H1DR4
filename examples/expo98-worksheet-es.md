@@ -24,4 +24,4 @@ Tienes una lista de participantes archivada y una afirmación que comprobar. El 
 - Indica si el nombre visible coincide con el parámetro del enlace. Cita las dos fuentes.
 - ¿Puedes determinar si alguien modificó la lista tras la primera captura? Explica qué registro adicional te ayudaría a comprobarlo.
 
-**Para docentes.** Comparte la ficha antes de mostrar la solución. Las guías ilustradas [en inglés](expo98-arquivo-en.md) y [en portugués](expo98-arquivo-pt.md) revelan la respuesta a un reto de Bellingcat e incluyen un diagrama de fuentes, las marcas de tiempo y los valores SHA-256 de los archivos originales.
+**Para docentes.** Comparte la ficha antes de mostrar la solución. La [guía ilustrada en español](expo98-arquivo-es.md) y sus versiones [en inglés](expo98-arquivo-en.md) y [en portugués](expo98-arquivo-pt.md) revelan la respuesta a un reto de Bellingcat e incluyen un diagrama de fuentes, las marcas de tiempo y los valores SHA-256 de los archivos originales.

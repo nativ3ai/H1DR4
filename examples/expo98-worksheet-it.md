@@ -24,4 +24,4 @@ Hai a disposizione un elenco di partecipanti e un’affermazione da verificare. 
 - Spiega se il nome visibile coincide con il parametro del link. Cita entrambe le fonti.
 - Puoi stabilire se qualcuno ha modificato l’elenco dopo la prima acquisizione? Indica quale altra fonte ti aiuterebbe a verificarlo.
 
-**Per chi insegna.** Distribuisci la scheda prima di mostrare la soluzione. Le guide illustrate [in inglese](expo98-arquivo-en.md), [in spagnolo](expo98-arquivo-es.md) e [in portoghese](expo98-arquivo-pt.md) contengono la risposta alla sfida di Bellingcat, il diagramma delle fonti e i valori SHA-256 dei file originali.
+**Per chi insegna.** Distribuisci la scheda prima di mostrare la soluzione. Le guide illustrate [in italiano](expo98-arquivo-it.md), [in inglese](expo98-arquivo-en.md), [in spagnolo](expo98-arquivo-es.md) e [in portoghese](expo98-arquivo-pt.md) contengono la risposta alla sfida di Bellingcat, il diagramma delle fonti e i valori SHA-256 dei file originali.

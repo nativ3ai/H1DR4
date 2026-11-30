@@ -1,5 +1,7 @@
 # Como verificar uma página arquivada da Expo ’98
 
+[English guide](expo98-arquivo-en.md).
+
 Neste exercício, vais comparar o que aparece numa página antiga com o que ficou guardado no HTML. O exemplo usa duas páginas da Expo ’98 preservadas pelo Arquivo.pt. Podes repetir a comparação sem conta.
 
 **Atenção:** o exercício inclui a solução de um desafio da Bellingcat.
